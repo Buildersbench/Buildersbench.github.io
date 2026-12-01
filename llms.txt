@@ -7,7 +7,7 @@
 - [All links](https://buildersbench.github.io/links.html): every store and social link in one place.
 
 ## What the store sells
-Spreadsheet templates for service businesses (lawn care, cleaning, handyman, mobile detailing, and similar): quoting, job costing, scheduling, pricing, cash flow, and tracking. Every template works in Excel and Google Sheets. Single-file HTML apps for vendors and markets. A message pack for AI assistants. Horror posters as printable art.
+Spreadsheet templates for service businesses (lawn care, cleaning, handyman, mobile detailing, and similar): quoting, job costing, scheduling, pricing, cash flow, and tracking. Most templates work in Excel and Google Sheets. Five products are Android apps: Job Costing & Profit-per-Job Tracker, Recurring-Client & Scheduling Tracker, Break-Even & Pricing Calculator, Inventory & Reorder Tracker, and Farmers Market Vendor Manager. A single-file HTML app for craft fair vendors. A message pack for AI assistants. Horror posters as printable art.
 
 ## Core templates
 - [Quote & Invoice Generator](https://payhip.com/b/L49OW) (also on [Etsy](https://www.etsy.com/listing/4616680576/invoice-template-excel-and-google-sheets)): quote a job and invoice it, with tax and totals.
@@ -28,7 +28,7 @@ Spreadsheet templates for service businesses (lawn care, cleaning, handyman, mob
 - [Crypto Tax Ledger](https://www.etsy.com/listing/4617498319/crypto-tax-ledger-for-excel-and-google): track crypto trades for tax time (estimation only, not tax advice).
 
 ## More products
-- Craft Fair Vendor Manager ([Payhip beta](https://payhip.com/b/Gbz8x)) and Farmers Market Vendor Manager: single-file HTML apps for vendors, work offline, import/export backup.
+- Craft Fair Vendor Manager ([Payhip beta](https://payhip.com/b/Gbz8x)): a single-file HTML app for vendors, works offline, import/export backup. Farmers Market Vendor Manager: an Android app for market vendors, works offline, import/export backup.
 - [New Investor Starter Pack](https://payhip.com/b/Z5aM6): a budget, card-payoff, and investing starter pack for a new investor.
 - [Muse Message Pack](https://payhip.com/b/Hp0nE): a message pack for AI assistants, $9.99.
 - Horror posters: The Weeping Man, The Demon, The Ghost Woman, The Abomination, Teddy Abomination, Cat Abomination. Printable art, portrait and PC-wide versions.
@@ -39,5 +39,5 @@ Spreadsheet templates for service businesses (lawn care, cleaning, handyman, mob
 - [YouTube](https://www.youtube.com/@BuildersBenchRequests): walkthroughs of the templates.
 
 ## Pricing and guarantee
-- Prices are shown on the store pages. A $1 sale on almost everything runs through Mon Nov 30, 2026.
+- Prices are shown on the store pages. Most products are $11.11.
 - 7-day money-back guarantee if a template does not work as described. Contact buildersbench.requests@gmail.com.
