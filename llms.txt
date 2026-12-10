@@ -10,22 +10,22 @@
 Spreadsheet templates for service businesses (lawn care, cleaning, handyman, mobile detailing, and similar): quoting, job costing, scheduling, pricing, cash flow, and tracking. Most templates work in Excel and Google Sheets. Five products are Android apps: Job Costing & Profit-per-Job Tracker, Recurring-Client & Scheduling Tracker, Break-Even & Pricing Calculator, Inventory & Reorder Tracker, and Farmers Market Vendor Manager. A single-file HTML app for craft fair vendors. A message pack for AI assistants. Horror posters as printable art.
 
 ## Core templates
-- [Quote & Invoice Generator](https://payhip.com/b/L49OW) (also on [Etsy](https://www.etsy.com/listing/4616680576/invoice-template-excel-and-google-sheets)): quote a job and invoice it, with tax and totals.
-- [Job Costing & Profit-per-Job Tracker](https://payhip.com/b/H74LF) (also on [Etsy](https://www.etsy.com/listing/4616682174/job-costing-spreadsheet-profit-per-job)): track labor, materials, and profit on every job.
-- [Recurring-Client & Scheduling Tracker](https://payhip.com/b/KjDHO) (also on [Etsy](https://www.etsy.com/listing/4616675035)): schedule repeat clients and track renewals.
-- [Break-Even & Pricing Calculator](https://payhip.com/b/sfVYw) (also on [Etsy](https://www.etsy.com/listing/4616677505/break-even-calculator-excel-pricing)): find the price a job must charge to break even.
-- [Service Business Spreadsheet Bundle](https://payhip.com/b/Kpwl4) (also on [Etsy](https://www.etsy.com/listing/4616676305/service-business-spreadsheet-bundle)): the Quote & Invoice Generator, Job Costing Tracker, and Scheduling Tracker together.
-- [Equipment Cost Calculator](https://www.etsy.com/listing/4617483813/equipment-cost-calculator-spreadsheet): true hourly cost of equipment and vehicles.
-- [Service Contract Renewal Tracker](https://www.etsy.com/listing/4617485167/service-contract-renewal-tracker): track contracts, renewals, and expiry dates.
-- [Marketing ROI Tracker](https://www.etsy.com/listing/4617496096/marketing-roi-tracker-spreadsheet-for): leads, conversions, and return on marketing spend.
-- [True Cost of Labor Calculator](https://www.etsy.com/listing/4617497400/employee-vs-subcontractor-cost): employee vs subcontractor cost per hour.
-- [Inventory & Reorder Tracker](https://www.etsy.com/listing/4617498714/inventory-and-supply-reordering-tracker): supplies, stock levels, and reorder points.
-- [13-Week Cash Flow Forecaster](https://www.etsy.com/listing/4617491275/13-week-cash-flow-forecaster-spreadsheet): 13 weeks of cash in and out.
-- [Employee Productivity Tracker](https://www.etsy.com/listing/4617502104/employee-productivity-tracker): hours, jobs, and output per employee.
-- [Business Growth Tracker](https://www.etsy.com/listing/4617503438/business-growth-tracker-spreadsheet-for): goals, revenue, and growth over time.
-- [Customer Retention Tracker](https://www.etsy.com/listing/4617495485/customer-retention-tracker-spreadsheet): customer lifetime value and retention.
-- [Resume Template](https://www.etsy.com/listing/4617496981/resume-template-for-excel-and-google): a one-page resume in Excel.
-- [Crypto Tax Ledger](https://www.etsy.com/listing/4617498319/crypto-tax-ledger-for-excel-and-google): track crypto trades for tax time (estimation only, not tax advice).
+- [Quote & Invoice Generator](https://payhip.com/b/L49OW) (also on [Etsy](https://buildersbenchshop.etsy.com/listing/4616680576/invoice-template-excel-and-google-sheets)): quote a job and invoice it, with tax and totals.
+- [Job Costing & Profit-per-Job Tracker](https://payhip.com/b/H74LF) (also on [Etsy](https://buildersbenchshop.etsy.com/listing/4616682174/job-costing-spreadsheet-profit-per-job)): track labor, materials, and profit on every job.
+- [Recurring-Client & Scheduling Tracker](https://payhip.com/b/KjDHO) (also on [Etsy](https://buildersbenchshop.etsy.com/listing/4616675035)): schedule repeat clients and track renewals.
+- [Break-Even & Pricing Calculator](https://payhip.com/b/sfVYw) (also on [Etsy](https://buildersbenchshop.etsy.com/listing/4616677505/break-even-calculator-excel-pricing)): find the price a job must charge to break even.
+- [Service Business Spreadsheet Bundle](https://payhip.com/b/Kpwl4) (also on [Etsy](https://buildersbenchshop.etsy.com/listing/4616676305/service-business-spreadsheet-bundle)): the Quote & Invoice Generator, Job Costing Tracker, and Scheduling Tracker together.
+- [Equipment Cost Calculator](https://buildersbenchshop.etsy.com/listing/4617483813/equipment-cost-calculator-spreadsheet): true hourly cost of equipment and vehicles.
+- [Service Contract Renewal Tracker](https://buildersbenchshop.etsy.com/listing/4617485167/service-contract-renewal-tracker): track contracts, renewals, and expiry dates.
+- [Marketing ROI Tracker](https://buildersbenchshop.etsy.com/listing/4617496096/marketing-roi-tracker-spreadsheet-for): leads, conversions, and return on marketing spend.
+- [True Cost of Labor Calculator](https://buildersbenchshop.etsy.com/listing/4617497400/employee-vs-subcontractor-cost): employee vs subcontractor cost per hour.
+- [Inventory & Reorder Tracker](https://buildersbenchshop.etsy.com/listing/4617498714/inventory-and-supply-reordering-tracker): supplies, stock levels, and reorder points.
+- [13-Week Cash Flow Forecaster](https://buildersbenchshop.etsy.com/listing/4617491275/13-week-cash-flow-forecaster-spreadsheet): 13 weeks of cash in and out.
+- [Employee Productivity Tracker](https://buildersbenchshop.etsy.com/listing/4617502104/employee-productivity-tracker): hours, jobs, and output per employee.
+- [Business Growth Tracker](https://buildersbenchshop.etsy.com/listing/4617503438/business-growth-tracker-spreadsheet-for): goals, revenue, and growth over time.
+- [Customer Retention Tracker](https://buildersbenchshop.etsy.com/listing/4617495485/customer-retention-tracker-spreadsheet): customer lifetime value and retention.
+- [Resume Template](https://buildersbenchshop.etsy.com/listing/4617496981/resume-template-for-excel-and-google): a one-page resume in Excel.
+- [Crypto Tax Ledger](https://buildersbenchshop.etsy.com/listing/4617498319/crypto-tax-ledger-for-excel-and-google): track crypto trades for tax time (estimation only, not tax advice).
 
 ## More products
 - Craft Fair Vendor Manager ([Payhip beta](https://payhip.com/b/Gbz8x)): a single-file HTML app for vendors, works offline, import/export backup. Farmers Market Vendor Manager: an Android app for market vendors, works offline, import/export backup.
