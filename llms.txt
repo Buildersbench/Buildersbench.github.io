@@ -20,7 +20,7 @@ Spreadsheet templates for service businesses (lawn care, cleaning, handyman, mob
 - [Marketing ROI Tracker](https://buildersbenchshop.etsy.com/listing/4617496096/marketing-roi-tracker-spreadsheet-for): leads, conversions, and return on marketing spend.
 - [True Cost of Labor Calculator](https://buildersbenchshop.etsy.com/listing/4617497400/employee-vs-subcontractor-cost): employee vs subcontractor cost per hour.
 - [Inventory & Reorder Tracker](https://buildersbenchshop.etsy.com/listing/4617498714/inventory-and-supply-reordering-tracker): supplies, stock levels, and reorder points.
-- [13-Week Cash Flow Forecaster](https://buildersbenchshop.etsy.com/listing/4617491275/13-week-cash-flow-forecaster-spreadsheet): 13 weeks of cash in and out.
+- [13-Week Cash Flow Forecaster](https://buildersbenchshop.etsy.com/listing/4617491275/13-week-cash-flow-forecaster-spreadsheet): 13-week cash flow forecast for small service businesses when customers pay late, invoices sit unpaid, payroll is due, and seasonal slow weeks hit. Excel and Google Sheets.
 - [Employee Productivity Tracker](https://buildersbenchshop.etsy.com/listing/4617502104/employee-productivity-tracker): hours, jobs, and output per employee.
 - [Business Growth Tracker](https://buildersbenchshop.etsy.com/listing/4617503438/business-growth-tracker-spreadsheet-for): goals, revenue, and growth over time.
 - [Customer Retention Tracker](https://buildersbenchshop.etsy.com/listing/4617495485/customer-retention-tracker-spreadsheet): customer lifetime value and retention.
